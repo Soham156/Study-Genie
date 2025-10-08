@@ -1,0 +1,414 @@
+.flashcards-page {
+  min-height: 100vh;
+  background: #faf5ff;
+}
+
+.page-content {
+  padding-top: 70px;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.features-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 15px;
+  background: #faf5ff;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+  color: #4c1d95;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card p {
+  color: #6b21a8;
+  line-height: 1.6;
+}
+
+.demo-section {
+  padding: 80px 0;
+  background: #faf5ff;
+}
+
+.demo-section h2 {
+  text-align: center;
+  color: #4c1d95;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.demo-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.upload-area, .flashcards-area {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.1);
+}
+
+.upload-area h3, .flashcards-area h3 {
+  color: #4c1d95;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.file-upload {
+  margin-bottom: 1.5rem;
+}
+
+.file-upload input[type="file"] {
+  display: none;
+}
+
+.upload-button {
+  display: inline-block;
+  background: #7c3aed;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-align: center;
+  width: 100%;
+}
+
+.upload-button:hover {
+  background: #6d28d9;
+}
+
+.file-name {
+  margin-top: 1rem;
+  color: #6b21a8;
+  font-size: 0.9rem;
+}
+
+.generate-btn {
+  background: #fbbf24;
+  color: #1f2937;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.generate-btn:hover:not(:disabled) {
+  background: #f59e0b;
+}
+
+.generate-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.flashcards-content {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading {
+  text-align: center;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e9d5ff;
+  border-top: 4px solid #7c3aed;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.placeholder {
+  color: #9ca3af;
+  text-align: center;
+}
+
+.flashcard-interface {
+  width: 100%;
+}
+
+.flashcards-preview h4 {
+  color: #4c1d95;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.flashcards-list {
+  margin-bottom: 2rem;
+}
+
+.flashcard-preview {
+  background: #faf5ff;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #7c3aed;
+}
+
+.preview-question {
+  color: #4c1d95;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.preview-answer {
+  color: #6b21a8;
+  font-size: 0.9rem;
+}
+
+.more-cards {
+  text-align: center;
+  color: #7c3aed;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+.study-btn {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.study-btn:hover {
+  background: #6d28d9;
+}
+
+.study-mode {
+  text-align: center;
+}
+
+.card-counter {
+  color: #6b21a8;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.flashcard {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.1);
+  border: 2px solid #e9d5ff;
+}
+
+.card-side {
+  margin-bottom: 1.5rem;
+}
+
+.card-side:last-child {
+  margin-bottom: 0;
+}
+
+.card-side h5 {
+  color: #7c3aed;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.card-side p {
+  color: #4c1d95;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.question-side {
+  border-bottom: 2px solid #e9d5ff;
+  padding-bottom: 1.5rem;
+}
+
+.answer-side {
+  background: #faf5ff;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.card-controls {
+  margin-bottom: 2rem;
+}
+
+.show-answer-btn {
+  background: #fbbf24;
+  color: #1f2937;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.show-answer-btn:hover {
+  background: #f59e0b;
+}
+
+.card-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-navigation button {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.card-navigation button:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.card-navigation button:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.how-it-works {
+  padding: 80px 0;
+  background: white;
+}
+
+.how-it-works h2 {
+  text-align: center;
+  color: #4c1d95;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.step {
+  text-align: center;
+  padding: 2rem;
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 auto 1.5rem;
+}
+
+.step h3 {
+  color: #4c1d95;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.step p {
+  color: #6b21a8;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .demo-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  
+  .card-navigation {
+    flex-direction: column;
+  }
+  
+  .flashcard {
+    padding: 1.5rem;
+  }
+}
